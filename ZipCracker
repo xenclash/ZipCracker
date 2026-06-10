@@ -38,4 +38,4 @@ if __name__ == "__main__":
     max_length = int(sys.argv[2]) if len(sys.argv) > 2 else 5
     brute_force(zip_filename, max_length)
 
-    print("\nZipCracker created by Marcelo M @Xenclash")
+    print("\nZipCracker created by @xenclash")
